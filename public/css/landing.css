@@ -1,0 +1,1890 @@
+/* ==========================================================================
+   WedPod Landing Page — Custom styles on top of Bootstrap 5
+   ========================================================================== */
+
+:root {
+  --wp-green: #1f4638;
+  --wp-green-dark: #16332a;
+  --wp-maroon: #6b1414;
+  --wp-maroon-light: #c0392b;
+  --wp-cream: #f2ede4;
+  --wp-cream-dark: #e8e1d4;
+  --wp-text-dark: #2a2a2a;
+  --wp-white: #ffffff;
+}
+
+body {
+  color: var(--wp-text-dark);
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+.font-serif {
+  font-family: "Playfair Display", "Georgia", serif;
+}
+
+.font-script {
+  font-family: "Great Vibes", "Brush Script MT", cursive;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ---------- Navbar ---------- */
+.wp-navbar {
+  background: rgba(20, 30, 25, 0.55);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  padding: 1.25rem 0;
+}
+
+.wp-navbar .nav-link {
+  color: var(--wp-white) !important;
+  font-weight: 500;
+}
+
+.wp-navbar .brand-script {
+  font-size: 1.6rem;
+  color: var(--wp-white);
+}
+
+/* ---------- Hero ---------- */
+.wp-hero {
+  position: relative;
+  min-height: 92vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.wp-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.15) 55%, rgba(0, 0, 0, 0) 100%);
+  z-index: 1;
+}
+
+.wp-hero-content {
+  position: relative;
+  z-index: 2;
+  color: var(--wp-white);
+  padding: 0 4rem;
+}
+
+.wp-hero-title {
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.wp-hero-sub {
+  font-size: 2.2rem;
+  font-weight: 300;
+}
+
+.wp-hero-desc {
+  max-width: 480px;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.btn-wp-primary {
+  background: var(--wp-maroon);
+  color: var(--wp-white);
+  border: none;
+  padding: 0.6rem 1.6rem;
+  border-radius: 4px;
+}
+
+.btn-wp-primary:hover {
+  background: #4d0f0f;
+  color: var(--wp-white);
+}
+
+.btn-wp-outline {
+  background: transparent;
+  color: var(--wp-white);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  padding: 0.6rem 1.6rem;
+  border-radius: 4px;
+}
+
+.btn-wp-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--wp-white);
+}
+
+/* ---------- Services strip ---------- */
+.wp-services {
+  background: var(--wp-cream);
+  padding: 3.5rem 0;
+}
+
+.wp-service-icon {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--wp-white);
+  border-radius: 50%;
+  margin: 0 auto 0.75rem;
+  color: var(--wp-maroon);
+  font-size: 1.4rem;
+}
+
+/* ---------- Trending venues (dark green) ---------- */
+.wp-trending {
+  background: var(--wp-green);
+  color: var(--wp-cream);
+  padding: 5rem 0;
+}
+
+.wp-trending h2 {
+  color: var(--wp-white);
+}
+
+.wp-trending .view-all {
+  color: var(--wp-maroon-light);
+  border-bottom: 1px solid var(--wp-maroon-light);
+  font-size: 0.9rem;
+}
+
+.wp-venue-card {
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.wp-venue-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wp-venue-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1.5rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+  color: var(--wp-white);
+  font-family: "Playfair Display", serif;
+}
+
+/* ---------- Booth checkout banner ---------- */
+.wp-booth-banner {
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  min-height: 260px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.wp-booth-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(20, 40, 30, 0.85) 0%, rgba(20, 40, 30, 0.15) 60%);
+}
+
+.wp-booth-banner-content {
+  position: relative;
+  z-index: 2;
+  color: var(--wp-white);
+  padding: 0 3rem;
+}
+
+/* ---------- How it works ---------- */
+.wp-how-card {
+  background: var(--wp-maroon);
+  color: var(--wp-white);
+  border-radius: 10px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  height: 100%;
+}
+
+.wp-how-card h5 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.wp-how-card p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+  margin-bottom: 0;
+}
+
+/* ---------- About us ---------- */
+.wp-about {
+  background: var(--wp-green);
+  color: var(--wp-cream);
+  padding: 5rem 0;
+}
+
+.wp-about img {
+  border-radius: 12px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wp-about p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* ---------- Reviews ---------- */
+.wp-reviews {
+  background: var(--wp-cream);
+  padding: 5rem 0;
+}
+
+.wp-review-card {
+  border: 1px solid #d8cfbe;
+  border-radius: 16px;
+  padding: 1.75rem;
+  height: 100%;
+  background: var(--wp-cream);
+}
+
+.wp-review-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.wp-review-card p {
+  font-size: 0.9rem;
+}
+
+.wp-stars {
+  color: var(--wp-maroon);
+  letter-spacing: 2px;
+}
+
+/* ---------- Footer ---------- */
+.wp-footer {
+  background: var(--wp-green-dark);
+  color: var(--wp-cream);
+  padding: 4rem 0 1.5rem;
+}
+
+.wp-footer h6 {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 1rem;
+}
+
+.wp-footer a {
+  color: var(--wp-cream);
+  opacity: 0.85;
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.wp-footer a:hover {
+  opacity: 1;
+  color: var(--wp-white);
+}
+
+.wp-footer .social-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0.5rem;
+  color: var(--wp-white);
+}
+
+.wp-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+/* ---------- Generic background helpers (used by components) ---------- */
+.wp-bg-cream  { background: var(--wp-cream); }
+.wp-bg-green  { background: var(--wp-green); color: var(--wp-cream); }
+.wp-bg-maroon { background: var(--wp-maroon); color: var(--wp-cream); }
+
+.wp-bg-green h2,
+.wp-bg-maroon h2 { color: var(--wp-white); }
+
+/* ---------- Quote banner ---------- */
+.wp-quote-banner {
+  padding: 2.5rem 1rem;
+}
+
+.wp-quote-text {
+  font-size: 1.6rem;
+}
+
+.wp-quote-cream  { background: var(--wp-cream); color: var(--wp-text-dark); }
+.wp-quote-maroon { background: var(--wp-maroon); color: var(--wp-white); }
+.wp-quote-green  { background: var(--wp-green); color: var(--wp-white); }
+
+/* ---------- Generic image grid / split gallery ---------- */
+.wp-grid-section,
+.wp-split-gallery {
+  padding: 5rem 0;
+}
+
+.wp-grid-card {
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.wp-grid-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wp-grid-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1.5rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+  color: var(--wp-white);
+  font-family: "Playfair Display", serif;
+}
+
+/* Standalone (always-visible) caption card variant, e.g. Photography "vibe & budget" grid */
+.wp-caption-card {
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.wp-caption-card .wp-caption-media {
+  flex: 1;
+  min-height: 160px;
+  background-size: cover;
+  background-position: center;
+}
+
+.wp-caption-card .wp-caption-text {
+  padding: 1.25rem 1.5rem;
+  font-family: "Playfair Display", serif;
+  font-size: 0.95rem;
+}
+
+.wp-caption-card.dark {
+  background: #141414;
+  color: var(--wp-white);
+}
+
+.wp-caption-card.light {
+  background: var(--wp-cream-dark);
+  color: var(--wp-text-dark);
+}
+
+/* ---------- Three simple steps + booking bar (Decorating page) ---------- */
+.wp-steps-section {
+  background: var(--wp-maroon);
+  color: var(--wp-white);
+  padding: 5rem 0;
+}
+
+.wp-step-card {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 260px;
+  background-size: cover;
+  background-position: center;
+}
+
+.wp-step-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.05));
+}
+
+.wp-step-label {
+  position: relative;
+  z-index: 2;
+  color: var(--wp-white);
+  font-weight: 600;
+  padding: 1rem 1.25rem;
+  position: absolute;
+  bottom: 0;
+}
+
+.wp-booking-bar {
+  background: var(--wp-white);
+  border-radius: 10px;
+  padding: 0.75rem;
+  color: var(--wp-text-dark);
+}
+
+.wp-booking-bar .form-select,
+.wp-booking-bar .form-control {
+  border: none;
+  background: transparent;
+}
+
+.wp-booking-bar .btn-check-availability {
+  background: #b08a4e;
+  color: var(--wp-white);
+  border: none;
+  white-space: nowrap;
+}
+
+/* ---------- Booth carousel (Decorating page) ---------- */
+.wp-booth-carousel {
+  background: var(--wp-cream);
+  padding: 5rem 0;
+}
+
+.wp-booth-card {
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--wp-white);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.wp-booth-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.wp-booth-card-body {
+  padding: 1rem 1.25rem;
+}
+
+.wp-booth-card-body .price {
+  color: var(--wp-maroon);
+  font-weight: 600;
+}
+
+.wp-carousel-arrow {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid #d8cfbe;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--wp-white);
+}
+
+/* ---------- Feature split (Booth page: image + text alternating) ---------- */
+.wp-feature-split {
+  background: var(--wp-cream);
+  padding: 4rem 0;
+}
+
+.wp-feature-split img {
+  border-radius: 10px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wp-feature-split p {
+  font-family: "Playfair Display", serif;
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+/* Bordered gallery container (Booth page bottom gallery) */
+.wp-gallery-frame {
+  border: 1px solid #d8cfbe;
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.wp-gallery-frame .wp-grid-card img {
+  height: 100%;
+}
+
+@media (max-width: 767px) {
+  .wp-hero-title { font-size: 2.6rem; }
+  .wp-hero-sub { font-size: 1.5rem; }
+  .wp-hero-content { padding: 0 1.5rem; }
+}
+
+/* =========================================================================
+   AUTH: split-image screens (Login / Sign up / Update password)
+   ========================================================================= */
+.wp-auth-wrap {
+  display: flex;
+  min-height: 100vh;
+}
+
+.wp-auth-image {
+  flex: 1 1 45%;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.wp-auth-panel {
+  flex: 1 1 55%;
+  background: var(--wp-cream);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem 6rem;
+  position: relative;
+}
+
+.wp-auth-panel-inner {
+  max-width: 460px;
+  width: 100%;
+}
+
+.wp-auth-title {
+  font-size: 2.75rem;
+  color: var(--wp-green-dark);
+}
+
+.wp-auth-sub {
+  color: #6b6558;
+}
+
+.wp-form-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--wp-green-dark);
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+.wp-input {
+  background: #efe9dc;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.wp-input:focus {
+  outline: none;
+  border-color: var(--wp-green);
+  background: #f5f1e6;
+}
+
+.wp-input-group {
+  position: relative;
+}
+
+.wp-input-toggle {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9a917f;
+  background: none;
+  border: none;
+}
+
+.wp-link-accent {
+  color: var(--wp-maroon-light);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.btn-wp-dark {
+  background: var(--wp-green-dark);
+  color: var(--wp-white);
+  border: none;
+  border-radius: 6px;
+  padding: 0.9rem 1.5rem;
+  width: 100%;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  font-size: 0.85rem;
+}
+
+.btn-wp-dark:hover {
+  background: #0c1f18;
+  color: var(--wp-white);
+}
+
+.wp-divider-text {
+  text-align: center;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  color: #9a917f;
+  position: relative;
+  margin: 1.75rem 0;
+}
+
+.wp-divider-text::before,
+.wp-divider-text::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  border-top: 1px solid #d8cfbe;
+}
+
+.wp-divider-text::before { left: 0; }
+.wp-divider-text::after { right: 0; }
+
+.wp-social-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.wp-social-btn {
+  flex: 1;
+  background: var(--wp-white);
+  border: 1px solid #e3dccb;
+  border-radius: 6px;
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.wp-back-home {
+  position: absolute;
+  left: 4rem;
+  bottom: 3rem;
+  color: var(--wp-text-dark);
+  font-family: "Playfair Display", serif;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+/* =========================================================================
+   AUTH: centered-card-over-photo screens (Forgot password / Check inbox)
+   ========================================================================= */
+.wp-centered-wrap {
+  position: relative;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+}
+
+.wp-centered-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 10, 10, 0.45);
+}
+
+.wp-centered-title {
+  position: relative;
+  z-index: 2;
+  color: var(--wp-white);
+  font-size: 3.5rem;
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.wp-centered-card {
+  position: relative;
+  z-index: 2;
+  border-radius: 16px;
+  padding: 3rem;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+.wp-centered-card.card-green {
+  background: var(--wp-green);
+  color: var(--wp-cream);
+}
+
+.wp-centered-card.card-cream {
+  background: var(--wp-cream);
+  color: var(--wp-text-dark);
+}
+
+.wp-centered-card h2 {
+  font-family: "Playfair Display", serif;
+}
+
+.wp-centered-card .wp-input {
+  text-align: left;
+}
+
+.wp-icon-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #cdeee0;
+  color: var(--wp-green-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.wp-back-home-light {
+  position: absolute;
+  left: 2rem;
+  bottom: 2rem;
+  z-index: 2;
+  color: var(--wp-white);
+  font-family: "Playfair Display", serif;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+/* =========================================================================
+   PROFILE SETUP WIZARD
+   ========================================================================= */
+.wp-wizard-page {
+  background: var(--wp-cream);
+  min-height: 100vh;
+  padding: 1.5rem 0 6rem;
+}
+
+.wp-wizard-topbar {
+  background: var(--wp-cream);
+  border: 1px solid #ded5c2;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.wp-wizard-topbar .nav-link {
+  color: var(--wp-text-dark) !important;
+  font-weight: 500;
+}
+
+.wp-wizard-topbar .brand-script {
+  color: var(--wp-text-dark);
+}
+
+.wp-step-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  font-size: 0.9rem;
+}
+
+.wp-step-meta .step-count {
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.wp-step-meta .step-label {
+  color: #8c8474;
+  font-weight: 500;
+}
+
+.wp-wizard-hero {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  min-height: 640px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 3rem;
+  color: var(--wp-white);
+}
+
+.wp-wizard-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 15, 10, 0.25);
+}
+
+.wp-wizard-hero-copy,
+.wp-wizard-hero-card {
+  position: relative;
+  z-index: 2;
+}
+
+.wp-wizard-hero-card {
+  background: rgba(242, 237, 228, 0.55);
+  backdrop-filter: blur(6px);
+  border-radius: 14px;
+  padding: 2.5rem;
+}
+
+.wp-wizard-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 3rem;
+}
+
+.wp-wizard-nav .prev-step {
+  color: var(--wp-green-dark);
+  font-weight: 500;
+}
+
+.btn-wp-outline-dark {
+  background: var(--wp-white);
+  border: 1px solid #d8cfbe;
+  color: var(--wp-text-dark);
+  border-radius: 6px;
+  padding: 0.7rem 1.5rem;
+  font-weight: 500;
+}
+
+/* Sliders */
+.wp-slider-block { margin-bottom: 1.75rem; }
+
+.wp-slider-block .slider-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem;
+}
+
+.wp-slider-block input[type="range"] {
+  width: 100%;
+  accent-color: var(--wp-green-dark);
+}
+
+.wp-slider-block.on-dark input[type="range"] {
+  accent-color: var(--wp-cream);
+}
+
+.wp-slider-block.on-dark .slider-label {
+  color: var(--wp-cream);
+}
+
+/* Guest list step */
+.wp-guestlist-panel {
+  background: var(--wp-green);
+  color: var(--wp-cream);
+  border-radius: 14px;
+  padding: 2.5rem;
+}
+
+.wp-venue-matches {
+  border: 1px solid #d8cfbe;
+  border-radius: 14px;
+  padding: 2.5rem;
+  height: 100%;
+}
+
+.wp-venue-match-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #eae4d6;
+}
+
+.wp-venue-match-item:last-child { border-bottom: none; }
+
+.wp-venue-match-thumb {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 1rem;
+}
+
+.wp-venue-match-info { flex: 1; }
+
+.btn-wp-select {
+  background: var(--wp-green-dark);
+  color: var(--wp-white);
+  border: none;
+  border-radius: 6px;
+  padding: 0.45rem 1rem;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+/* Vibe & aesthetic step */
+.wp-vibe-shell {
+  border: 1px solid #d8cfbe;
+  border-radius: 14px;
+  padding: 2rem;
+  height: 100%;
+}
+
+.wp-vibe-card {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 175px;
+}
+
+.wp-vibe-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wp-vibe-card-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0.85rem 1rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0));
+  color: var(--wp-white);
+}
+
+.wp-vibe-card-caption .title { font-weight: 700; font-size: 0.95rem; }
+.wp-vibe-card-caption .desc { font-size: 0.78rem; opacity: 0.9; }
+
+.wp-vibe-photo {
+  border-radius: 14px;
+  overflow: hidden;
+  height: 100%;
+  min-height: 640px;
+  position: relative;
+}
+
+.wp-vibe-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wp-vibe-photo-dots {
+  position: absolute;
+  bottom: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.4rem;
+}
+
+.wp-vibe-photo-dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.wp-vibe-photo-dots span.active { background: var(--wp-white); }
+
+/* Budget projection box */
+.wp-budget-box {
+  border: 1px solid #d8cfbe;
+  border-radius: 14px;
+  padding: 2rem;
+}
+
+.wp-budget-box .eyebrow {
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 1rem;
+}
+
+.wp-budget-figure {
+  color: var(--wp-maroon-light);
+  font-weight: 700;
+  font-size: 2.2rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Step 5: completion */
+.wp-complete-box {
+  border: 1px solid #d8cfbe;
+  border-radius: 14px;
+  padding: 4rem 3rem;
+  text-align: center;
+  max-width: 720px;
+  margin: 3rem auto;
+}
+
+.wp-complete-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--wp-maroon);
+  color: var(--wp-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.wp-complete-box h2 {
+  color: var(--wp-green-dark);
+}
+
+/* =========================================================================
+   DASHBOARD + LOGOUT MODAL
+   ========================================================================= */
+.wp-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: var(--wp-cream-dark);
+}
+
+.wp-dash-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: var(--wp-green);
+  color: var(--wp-cream);
+  padding: 2rem 1.75rem;
+}
+
+.wp-dash-sidebar .brand-script {
+  color: var(--wp-white);
+  font-size: 1.6rem;
+}
+
+.wp-dash-sidebar h6 {
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  opacity: 0.6;
+  margin: 2rem 0 0.75rem;
+}
+
+.wp-dash-sidebar a {
+  color: var(--wp-cream);
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.55rem 0;
+  opacity: 0.9;
+  text-decoration: none;
+}
+
+.wp-dash-sidebar a:hover { opacity: 1; }
+
+.wp-dash-main {
+  flex: 1;
+  padding: 2rem 2.5rem;
+}
+
+.wp-dash-search {
+  background: var(--wp-white);
+  border-radius: 30px;
+  padding: 0.65rem 1.25rem;
+  border: 1px solid #e3dccb;
+  max-width: 340px;
+}
+
+.wp-dash-stat {
+  border-radius: 12px;
+  padding: 1.5rem;
+  color: var(--wp-white);
+  background: #2f4b41;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.wp-dash-stat.accent { background: var(--wp-green); }
+
+.wp-dash-stat .stat-figure {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.wp-dash-panel {
+  background: var(--wp-white);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.wp-dash-activity-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #efe9dc;
+  font-size: 0.9rem;
+}
+
+.wp-status-pill {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.15rem 0.6rem;
+  border-radius: 20px;
+}
+
+.wp-status-pill.confirmed { background: #dcefe3; color: #1f6b46; }
+.wp-status-pill.pending { background: #f6e8c9; color: #8a6d1f; }
+
+.wp-dash-timeline-item {
+  display: flex;
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.wp-dash-timeline-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--wp-green-dark);
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+/* Logout confirmation modal */
+.wp-logout-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: #fbe2e2;
+  color: var(--wp-maroon-light);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.wp-modal-content {
+  border-radius: 16px;
+  border: none;
+  padding: 1rem;
+}
+
+/* =========================================================================
+   FLASH TOAST (login / signup / general success messages)
+   ========================================================================= */
+.wp-toast-wrap {
+  position: fixed;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 2000;
+  transition: opacity 0.4s ease;
+}
+
+.wp-toast {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--wp-green-dark);
+  color: var(--wp-white);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  max-width: 380px;
+}
+
+.wp-toast-icon {
+  color: #7fd9a8;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.wp-toast-text {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.wp-toast-close {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+  line-height: 1;
+  margin-left: auto;
+}
+
+.wp-toast-close:hover { color: var(--wp-white); }
+
+@media (max-width: 576px) {
+  .wp-toast-wrap { left: 1rem; right: 1rem; top: 1rem; }
+  .wp-toast { max-width: none; }
+}
+
+/* =========================================================================
+   VENUE SEARCH / FILTER / NO RESULT
+   ========================================================================= */
+.wp-search-hero {
+  background: var(--wp-cream);
+  padding: 6.5rem 0 2rem;
+}
+
+.wp-search-box {
+  background: var(--wp-white);
+  border: 1px solid #e3dccb;
+  border-radius: 30px;
+  padding: 0.9rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.wp-search-box input {
+  border: none;
+  background: transparent;
+  flex: 1;
+  font-size: 0.95rem;
+}
+.wp-search-box input:focus { outline: none; }
+
+.wp-browse-shell { background: var(--wp-cream); padding-bottom: 4rem; }
+
+.wp-filter-panel {
+  background: var(--wp-white);
+  border: 1px solid #e3dccb;
+  border-radius: 14px;
+  padding: 1.5rem;
+}
+
+.wp-filter-panel label.section-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8c8474;
+  margin: 1.25rem 0 0.5rem;
+  display: block;
+}
+
+.wp-filter-panel label.section-label:first-child { margin-top: 0; }
+
+.wp-filter-option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.9rem;
+  color: var(--wp-text-dark);
+}
+
+.wp-filter-option.active,
+.wp-filter-option:hover {
+  background: var(--wp-cream-dark);
+}
+
+.wp-pill-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+.wp-pill-tab {
+  border: 1px solid #d8cfbe;
+  border-radius: 30px;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.85rem;
+  background: var(--wp-white);
+  color: var(--wp-text-dark);
+}
+
+.wp-pill-tab.active {
+  background: var(--wp-green-dark);
+  color: var(--wp-white);
+  border-color: var(--wp-green-dark);
+}
+
+.wp-venue-result-card {
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--wp-white);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  height: 100%;
+}
+
+.wp-venue-result-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.wp-venue-result-body { padding: 1rem 1.25rem; }
+.wp-venue-result-body .price { color: var(--wp-maroon); font-weight: 600; }
+
+.wp-filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid #d8cfbe;
+  border-radius: 30px;
+  padding: 0.4rem 1rem;
+  font-size: 0.82rem;
+  background: var(--wp-white);
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.wp-filter-chip.clear {
+  color: var(--wp-maroon-light);
+  border-color: var(--wp-maroon-light);
+}
+
+.wp-list-row {
+  border: 1px solid #e3dccb;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: var(--wp-white);
+  margin-bottom: 1rem;
+}
+
+.wp-list-row img {
+  width: 110px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.wp-list-row .info { flex: 1; }
+.wp-list-row .price { color: var(--wp-maroon); font-weight: 700; font-size: 1.1rem; white-space: nowrap; }
+
+.wp-empty-state {
+  text-align: center;
+  padding: 5rem 1rem;
+}
+
+.wp-empty-icon {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #ecd9b0;
+  color: #8a6d1f;
+  font-size: 2.4rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+/* =========================================================================
+   LISTING DETAIL (Venue / Restaurant / Booth)
+   ========================================================================= */
+.wp-detail-hero {
+  min-height: 260px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 6rem 0 2rem;
+  position: relative;
+}
+
+.wp-detail-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.75), rgba(0,0,0,0.15));
+}
+
+.wp-detail-hero-content { position: relative; z-index: 2; color: var(--wp-white); }
+
+.wp-detail-header {
+  background: var(--wp-cream);
+  padding: 1.75rem 0;
+  border-bottom: 1px solid #e3dccb;
+}
+
+.wp-detail-tag {
+  display: inline-block;
+  border-radius: 30px;
+  padding: 0.3rem 1rem;
+  font-size: 0.8rem;
+  margin-right: 0.5rem;
+  border: 1px solid #d8cfbe;
+  background: var(--wp-white);
+}
+
+.wp-detail-tag.solid {
+  background: var(--wp-green-dark);
+  color: var(--wp-white);
+  border-color: var(--wp-green-dark);
+}
+
+.wp-detail-price {
+  color: var(--wp-maroon);
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.wp-detail-carousel {
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  gap: 1rem;
+}
+
+.wp-detail-carousel img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.wp-menu-card {
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--wp-white);
+  height: 100%;
+}
+
+.wp-menu-card img { width: 100%; height: 160px; object-fit: cover; }
+.wp-menu-card .body { padding: 1rem 1.25rem; }
+.wp-menu-card .price { color: var(--wp-maroon-light); font-weight: 600; }
+
+.wp-room-card {
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  height: 260px;
+}
+
+.wp-room-card img { width: 100%; height: 100%; object-fit: cover; }
+
+.wp-room-card-caption {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: 1rem 1.25rem;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0));
+  color: var(--wp-white);
+}
+
+.wp-room-card-caption .price { color: #f0d8a0; font-size: 0.85rem; }
+
+.wp-detail-review-summary {
+  text-align: center;
+}
+
+.wp-detail-review-summary .score {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #e8c374;
+}
+
+.wp-review-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.wp-review-bar-row .bar {
+  flex: 1;
+  height: 4px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.wp-review-bar-row .bar span {
+  display: block;
+  height: 100%;
+  background: #e8c374;
+}
+
+.wp-mini-review {
+  background: var(--wp-white);
+  color: var(--wp-text-dark);
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.wp-detail-actions {
+  position: sticky;
+  bottom: 0;
+  background: var(--wp-cream);
+  padding: 1.25rem 0;
+  border-top: 1px solid #e3dccb;
+}
+
+/* Booth-specific: filter preset preview */
+.wp-preset-preview {
+  background: var(--wp-green-dark);
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+.wp-preset-preview .swatch { height: 200px; background-size: cover; background-position: center; }
+.wp-preset-preview .info { background: var(--wp-white); color: var(--wp-text-dark); padding: 1rem 1.25rem; }
+.wp-preset-swatches { display: flex; gap: 0.5rem; margin-top: 0.75rem; }
+.wp-preset-swatches span { width: 22px; height: 22px; border-radius: 50%; display: inline-block; border: 2px solid var(--wp-white); box-shadow: 0 0 0 1px #d8cfbe; }
+
+/* =========================================================================
+   BOOKING FLOW: date/time, add-ons, summary, review, checkout, results
+   ========================================================================= */
+.wp-booking-shell { background: var(--wp-cream); min-height: 100vh; padding: 6rem 0 4rem; }
+
+.wp-datetime-panel {
+  background: var(--wp-green-dark);
+  color: var(--wp-white);
+  border-radius: 16px;
+  padding: 2.5rem;
+}
+
+.wp-datetime-panel .calendar-box {
+  background: var(--wp-white);
+  color: var(--wp-text-dark);
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+
+.wp-calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0.35rem; text-align: center; font-size: 0.85rem; }
+.wp-calendar-grid .dow { font-weight: 600; opacity: 0.6; padding-bottom: 0.5rem; }
+.wp-calendar-grid .day { padding: 0.5rem 0; border-radius: 6px; cursor: pointer; }
+.wp-calendar-grid .day.muted { opacity: 0.3; }
+.wp-calendar-grid .day.selected { background: var(--wp-green); color: var(--wp-white); font-weight: 700; }
+
+.wp-slot-card {
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 10px;
+  padding: 1rem;
+  cursor: pointer;
+  background: rgba(255,255,255,0.04);
+}
+
+.wp-slot-card.selected {
+  border-color: #e8c374;
+  background: rgba(232, 195, 116, 0.15);
+}
+
+.wp-slot-card .label { font-size: 0.85rem; opacity: 0.85; }
+.wp-slot-card .price { font-weight: 700; font-size: 1.1rem; }
+
+.wp-addon-card {
+  border: 1px solid #e3dccb;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  margin-bottom: 1.25rem;
+  background: var(--wp-white);
+  position: relative;
+}
+
+.wp-addon-card img { width: 160px; height: 100%; min-height: 140px; object-fit: cover; }
+.wp-addon-card .body { padding: 1.25rem 1.5rem; flex: 1; display: flex; flex-direction: column; }
+.wp-addon-badge {
+  position: absolute; top: 0.75rem; left: 0.75rem;
+  background: var(--wp-maroon); color: var(--wp-white);
+  font-size: 0.7rem; padding: 0.2rem 0.6rem; border-radius: 4px;
+  z-index: 2;
+}
+
+.wp-cart-panel {
+  background: var(--wp-white);
+  border: 1px solid #e3dccb;
+  border-radius: 14px;
+  padding: 1.5rem;
+  position: sticky;
+  top: 1.5rem;
+}
+
+.wp-cart-empty {
+  text-align: center;
+  padding: 2rem 0;
+  color: #8c8474;
+}
+
+.wp-summary-block {
+  border: 1px solid #e3dccb;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+  background: var(--wp-white);
+}
+
+.wp-summary-block h5 { font-family: "Playfair Display", serif; }
+.wp-summary-block .edit-link { color: var(--wp-maroon-light); font-size: 0.85rem; }
+
+.wp-summary-line-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid #efe9dc;
+}
+.wp-summary-line-item:last-child { border-bottom: none; }
+.wp-summary-line-item img { width: 56px; height: 56px; object-fit: cover; border-radius: 8px; }
+.wp-summary-line-item .price { color: var(--wp-maroon-light); font-weight: 600; white-space: nowrap; }
+
+/* Stepper (Booking Summary 2 / Checkout) */
+.wp-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.wp-stepper .step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: #8c8474;
+}
+
+.wp-stepper .dot {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--wp-cream-dark);
+  border: 2px solid #d8cfbe;
+}
+
+.wp-stepper .step.active .dot {
+  background: var(--wp-green-dark);
+  border-color: var(--wp-green-dark);
+  box-shadow: 0 0 0 4px rgba(31, 70, 56, 0.15);
+}
+
+.wp-stepper .step.active { color: var(--wp-green-dark); font-weight: 600; }
+
+.wp-stepper .line { width: 60px; height: 1px; background: #d8cfbe; margin-bottom: 1.1rem; }
+
+.wp-review-card-box {
+  max-width: 640px;
+  margin: 0 auto;
+  border: 1px solid #e3dccb;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--wp-white);
+}
+
+.wp-review-card-box .head {
+  background: var(--wp-maroon);
+  color: var(--wp-white);
+  text-align: center;
+  padding: 1rem;
+  font-family: "Playfair Display", serif;
+  font-size: 1.4rem;
+}
+
+.wp-review-card-box .body { padding: 2rem; }
+
+.wp-review-line {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0;
+  font-size: 0.95rem;
+}
+
+.wp-payment-card {
+  max-width: 560px;
+  margin: 0 auto;
+  background: var(--wp-white);
+  border-radius: 14px;
+  padding: 2rem;
+}
+
+.wp-payment-card .card-brand { width: 34px; opacity: 0.85; }
+
+.wp-result-shell {
+  min-height: 100vh;
+  background: var(--wp-cream);
+  display: flex;
+  flex-direction: column;
+  padding: 3rem 1.5rem;
+}
+
+.wp-result-icon-success {
+  width: 90px; height: 90px; border-radius: 50%;
+  background: #d3f3de;
+  color: #1f6b46;
+  font-size: 2.4rem;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+
+.wp-result-icon-fail {
+  width: 90px; height: 90px; border-radius: 50%;
+  background: #f6d3d3;
+  color: var(--wp-maroon-light);
+  font-size: 2.4rem;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+
+.wp-receipt-card {
+  max-width: 480px;
+  margin: 0 auto;
+  border: 1px solid #e3dccb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  background: var(--wp-white);
+}
+
+.wp-receipt-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid #efe9dc;
+  font-size: 0.9rem;
+}
+.wp-receipt-row:last-child { border-bottom: none; }
+
+.wp-confirmation-shell {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wp-confirmation-shell::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.55);
+}
+
+.wp-confirmation-card {
+  position: relative;
+  z-index: 2;
+  max-width: 560px;
+  width: 100%;
+  text-align: center;
+  background: rgba(242, 237, 228, 0.9);
+  border-radius: 18px;
+  padding: 3rem 2.5rem;
+  margin: 1.5rem;
+}
+
+.wp-booking-ref {
+  display: inline-block;
+  background: var(--wp-white);
+  border: 1px solid #d8cfbe;
+  border-radius: 8px;
+  padding: 0.5rem 1.5rem;
+  margin: 1rem 0;
+}
+
+.wp-booking-ref .label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.5px; color: #8c8474; }
+.wp-booking-ref .value { font-weight: 700; font-family: "Playfair Display", serif; }
+
+/* =========================================================================
+   GUEST BOOK (QR generator + entries table)
+   ========================================================================= */
+.wp-qr-card {
+  border: 2px solid #e8c374;
+  border-radius: 16px;
+  padding: 1.5rem;
+  max-width: 320px;
+  margin: 2rem auto 1.5rem;
+  text-align: center;
+  background: var(--wp-white);
+}
+
+.wp-qr-tag {
+  display: inline-block;
+  background: var(--wp-green-dark);
+  color: var(--wp-white);
+  border-radius: 6px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.wp-qr-image {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.wp-qr-actions {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 1.5rem 0;
+}
+
+.wp-qr-actions .action { text-align: center; font-size: 0.75rem; color: #6b6558; }
+.wp-qr-actions .action i {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  border: 1px solid #d8cfbe;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 0.4rem;
+  font-size: 1.05rem;
+}
+
+.wp-guestbook-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.wp-guestbook-table th {
+  text-align: left;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.5px;
+  color: #8c8474;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #efe9dc;
+}
+
+.wp-guestbook-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #efe9dc;
+}
+
+.wp-comment-pill {
+  background: var(--wp-cream-dark);
+  border-radius: 20px;
+  padding: 0.25rem 0.85rem;
+  font-size: 0.8rem;
+  display: inline-block;
+}
+
+/* Guest scan page (public, no dashboard chrome) */
+.wp-scan-shell {
+  min-height: 100vh;
+  background: var(--wp-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.wp-scan-card {
+  background: var(--wp-cream);
+  border-radius: 16px;
+  padding: 2.5rem;
+  max-width: 460px;
+  width: 100%;
+}
